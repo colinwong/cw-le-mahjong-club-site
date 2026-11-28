@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "bundleID": "com.colinwong.lemahjongclub",
   "version": "1.0",
-  "build": "531",
+  "build": "533",
   "minimumOS": "26.0",
-  "expiresAt": "2027-02-26T21:25:34Z",
+  "expiresAt": "2027-02-26T23:22:20Z",
   "available": true
 }
